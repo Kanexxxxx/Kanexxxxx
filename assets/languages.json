@@ -14,7 +14,7 @@
     },
     {
       "name": "Python",
-      "bytes": 984154,
+      "bytes": 986651,
       "hex": "#3572A5",
       "key": "python"
     },
@@ -50,7 +50,7 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 5096,
+      "bytes": 10819,
       "hex": "#012456",
       "key": "powershell"
     },
