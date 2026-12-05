@@ -1,22 +1,52 @@
 {
   "languages": [
     {
-      "name": "TypeScript",
-      "bytes": 2674423,
-      "hex": "#3178c6",
-      "key": "typescript"
-    },
-    {
       "name": "JavaScript",
-      "bytes": 1084660,
+      "bytes": 36077081,
       "hex": "#f1e05a",
       "key": "javascript"
     },
     {
+      "name": "HTML",
+      "bytes": 22691288,
+      "hex": "#e34c26",
+      "key": "html"
+    },
+    {
       "name": "Python",
-      "bytes": 986651,
+      "bytes": 18428758,
       "hex": "#3572A5",
       "key": "python"
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 8265632,
+      "hex": "#3178c6",
+      "key": "typescript"
+    },
+    {
+      "name": "Rust",
+      "bytes": 1986376,
+      "hex": "#dea584",
+      "key": "lang-rust"
+    },
+    {
+      "name": "CSS",
+      "bytes": 1339190,
+      "hex": "#663399",
+      "key": "css"
+    },
+    {
+      "name": "Shell",
+      "bytes": 1262032,
+      "hex": "#89e051",
+      "key": "bash"
+    },
+    {
+      "name": "Luau",
+      "bytes": 723436,
+      "hex": "#00A2FF",
+      "key": "lua"
     },
     {
       "name": "GDScript",
@@ -25,41 +55,22 @@
       "key": "gdscript"
     },
     {
-      "name": "HTML",
-      "bytes": 430793,
-      "hex": "#e34c26",
-      "key": "html"
-    },
-    {
-      "name": "CSS",
-      "bytes": 396551,
-      "hex": "#663399",
-      "key": "css"
-    },
-    {
-      "name": "Shell",
-      "bytes": 144352,
-      "hex": "#89e051",
-      "key": "bash"
-    },
-    {
-      "name": "PLpgSQL",
-      "bytes": 138820,
-      "hex": "#336790",
-      "key": "sql"
-    },
-    {
       "name": "PowerShell",
-      "bytes": 13640,
+      "bytes": 343842,
       "hex": "#012456",
       "key": "powershell"
     },
     {
-      "name": "Lua",
-      "bytes": 0,
-      "hex": null,
-      "extra": true,
-      "key": "lua"
+      "name": "Swift",
+      "bytes": 195980,
+      "hex": "#F05138",
+      "key": "lang-swift"
+    },
+    {
+      "name": "PLpgSQL",
+      "bytes": 154951,
+      "hex": "#336790",
+      "key": "sql"
     }
   ]
 }
