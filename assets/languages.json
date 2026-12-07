@@ -2,19 +2,19 @@
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 36080209,
+      "bytes": 36088036,
       "hex": "#f1e05a",
       "key": "javascript"
     },
     {
       "name": "HTML",
-      "bytes": 22692045,
+      "bytes": 22712774,
       "hex": "#e34c26",
       "key": "html"
     },
     {
       "name": "Python",
-      "bytes": 20098553,
+      "bytes": 20135131,
       "hex": "#3572A5",
       "key": "python"
     },
