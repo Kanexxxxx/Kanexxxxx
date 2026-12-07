@@ -65,18 +65,18 @@
 .rise,.pop{animation-name:fade!important}
 }
 </style>
-<g class="fade" style="animation-delay:0.55s">
+<g class="fade" style="animation-delay:0.51s">
 <rect width="164" height="64" rx="16" fill="url(#t-bg)"/>
 <rect width="164" height="64" rx="16" fill="url(#t-glow)"/>
 <rect width="164" height="64" rx="16" fill="#fff" fill-opacity=".03"/>
-<g clip-path="url(#t-clip)"><circle class="ripple" style="animation-delay:-3.2s;animation-duration:12s" cx="32" cy="32" r="190" fill="url(#t-rip)"/></g>
+<g clip-path="url(#t-clip)"><circle class="ripple" style="animation-delay:-3.42s;animation-duration:12s" cx="32" cy="32" r="190" fill="url(#t-rip)"/></g>
 <rect x="12" y="12" width="40" height="40" rx="12" fill="#f26650" fill-opacity=".12" stroke="#f26650" stroke-opacity=".35"/>
 <svg x="17" y="17" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#F05138" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
 <g fill="#eef2fb"><use href="#f0g90" transform="matrix(0.0065918 0 0 0.0065918 62 30)"/><use href="#f0g233" transform="matrix(0.0065918 0 0 0.0065918 70.78 30)"/><use href="#f0g167" transform="matrix(0.0065918 0 0 0.0065918 82.11 30)"/><use href="#f0g160" transform="matrix(0.0065918 0 0 0.0065918 85.64 30)"/><use href="#f0g217" transform="matrix(0.0065918 0 0 0.0065918 90.89 30)"/></g>
 <g fill="#6f7b96"><use href="#f1g90" transform="matrix(0.0095 0 0 0.0095 62 46)"/><use href="#f1g80" transform="matrix(0.0095 0 0 0.0095 67.7 46)"/><use href="#f1g92" transform="matrix(0.0095 0 0 0.0095 73.4 46)"/><use href="#f1g78" transform="matrix(0.0095 0 0 0.0095 79.1 46)"/><use href="#f1g109" transform="matrix(0.0095 0 0 0.0095 84.8 46)"/><use href="#f1g59" transform="matrix(0.0095 0 0 0.0095 90.5 46)"/><use href="#f1g78" transform="matrix(0.0095 0 0 0.0095 96.2 46)"/><use href="#f1g72" transform="matrix(0.0095 0 0 0.0095 101.9 46)"/><use href="#f1g91" transform="matrix(0.0095 0 0 0.0095 107.6 46)"/></g>
-<g class="nudge" style="animation-delay:-3.2s;animation-duration:12s"><path d="M145.8 18.2L152.2 11.8M147.88 11.8H152.2V16.12" fill="none" stroke="#6f7b96" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="nudge" style="animation-delay:-3.42s;animation-duration:12s"><path d="M145.8 18.2L152.2 11.8M147.88 11.8H152.2V16.12" fill="none" stroke="#6f7b96" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
 <rect x="16" y=".6" width="132" height="1" fill="url(#t-top)"/>
 <rect x=".5" y=".5" width="163" height="63" rx="15.5" fill="none" stroke="url(#t-edge)"/>
-<rect class="edge" style="animation-delay:-3.2s;animation-duration:12s" x="0.75" y="0.75" width="162.5" height="62.5" rx="15.25" fill="none" stroke="url(#t-edgeglow)" stroke-width="1.5"/>
+<rect class="edge" style="animation-delay:-3.42s;animation-duration:12s" x="0.75" y="0.75" width="162.5" height="62.5" rx="15.25" fill="none" stroke="url(#t-edgeglow)" stroke-width="1.5"/>
 </g>
 </svg>

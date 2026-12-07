@@ -2,25 +2,25 @@
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 36077081,
+      "bytes": 36080209,
       "hex": "#f1e05a",
       "key": "javascript"
     },
     {
       "name": "HTML",
-      "bytes": 22691288,
+      "bytes": 22692045,
       "hex": "#e34c26",
       "key": "html"
     },
     {
       "name": "Python",
-      "bytes": 18428758,
+      "bytes": 20098553,
       "hex": "#3572A5",
       "key": "python"
     },
     {
       "name": "TypeScript",
-      "bytes": 8265632,
+      "bytes": 8279795,
       "hex": "#3178c6",
       "key": "typescript"
     },
@@ -38,33 +38,33 @@
     },
     {
       "name": "Shell",
-      "bytes": 1262032,
+      "bytes": 1263367,
       "hex": "#89e051",
       "key": "bash"
     },
     {
       "name": "Luau",
-      "bytes": 723436,
+      "bytes": 724022,
       "hex": "#00A2FF",
       "key": "lua"
     },
     {
       "name": "GDScript",
-      "bytes": 683990,
+      "bytes": 684521,
       "hex": "#355570",
       "key": "gdscript"
     },
     {
-      "name": "PowerShell",
-      "bytes": 343842,
-      "hex": "#012456",
-      "key": "powershell"
-    },
-    {
       "name": "Swift",
-      "bytes": 195980,
+      "bytes": 364463,
       "hex": "#F05138",
       "key": "lang-swift"
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 348206,
+      "hex": "#012456",
+      "key": "powershell"
     },
     {
       "name": "PLpgSQL",
