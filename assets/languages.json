@@ -1,52 +1,22 @@
 {
   "languages": [
     {
-      "name": "JavaScript",
-      "bytes": 36088036,
-      "hex": "#f1e05a",
-      "key": "javascript"
-    },
-    {
-      "name": "HTML",
-      "bytes": 22712774,
-      "hex": "#e34c26",
-      "key": "html"
-    },
-    {
       "name": "Python",
-      "bytes": 20135131,
+      "bytes": 3025586,
       "hex": "#3572A5",
       "key": "python"
     },
     {
       "name": "TypeScript",
-      "bytes": 8279795,
+      "bytes": 2688586,
       "hex": "#3178c6",
       "key": "typescript"
     },
     {
-      "name": "Rust",
-      "bytes": 1986376,
-      "hex": "#dea584",
-      "key": "lang-rust"
-    },
-    {
-      "name": "CSS",
-      "bytes": 1339190,
-      "hex": "#663399",
-      "key": "css"
-    },
-    {
-      "name": "Shell",
-      "bytes": 1263367,
-      "hex": "#89e051",
-      "key": "bash"
-    },
-    {
-      "name": "Luau",
-      "bytes": 724022,
-      "hex": "#00A2FF",
-      "key": "lua"
+      "name": "JavaScript",
+      "bytes": 1175508,
+      "hex": "#f1e05a",
+      "key": "javascript"
     },
     {
       "name": "GDScript",
@@ -55,22 +25,53 @@
       "key": "gdscript"
     },
     {
+      "name": "HTML",
+      "bytes": 520892,
+      "hex": "#e34c26",
+      "key": "html"
+    },
+    {
+      "name": "CSS",
+      "bytes": 415100,
+      "hex": "#663399",
+      "key": "css"
+    },
+    {
       "name": "Swift",
-      "bytes": 364463,
+      "bytes": 168483,
       "hex": "#F05138",
       "key": "lang-swift"
     },
     {
+      "name": "Shell",
+      "bytes": 155755,
+      "hex": "#89e051",
+      "key": "bash"
+    },
+    {
+      "name": "PLpgSQL",
+      "bytes": 138820,
+      "hex": "#336790",
+      "key": "sql"
+    },
+    {
+      "name": "Go",
+      "bytes": 59143,
+      "hex": "#00ADD8",
+      "key": "lang-go"
+    },
+    {
       "name": "PowerShell",
-      "bytes": 348206,
+      "bytes": 33410,
       "hex": "#012456",
       "key": "powershell"
     },
     {
-      "name": "PLpgSQL",
-      "bytes": 154951,
-      "hex": "#336790",
-      "key": "sql"
+      "name": "Lua",
+      "bytes": 0,
+      "hex": null,
+      "extra": true,
+      "key": "lua"
     }
   ]
 }

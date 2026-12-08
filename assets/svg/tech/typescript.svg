@@ -65,18 +65,18 @@
 .rise,.pop{animation-name:fade!important}
 }
 </style>
-<g class="fade" style="animation-delay:0.27s">
+<g class="fade" style="animation-delay:0.19s">
 <rect width="164" height="64" rx="16" fill="url(#t-bg)"/>
 <rect width="164" height="64" rx="16" fill="url(#t-glow)"/>
 <rect width="164" height="64" rx="16" fill="#fff" fill-opacity=".03"/>
-<g clip-path="url(#t-clip)"><circle class="ripple" style="animation-delay:-4.74s;animation-duration:12s" cx="32" cy="32" r="190" fill="url(#t-rip)"/></g>
+<g clip-path="url(#t-clip)"><circle class="ripple" style="animation-delay:-5.18s;animation-duration:12s" cx="32" cy="32" r="190" fill="url(#t-rip)"/></g>
 <rect x="12" y="12" width="40" height="40" rx="12" fill="#6298d4" fill-opacity=".12" stroke="#6298d4" stroke-opacity=".35"/>
 <svg x="17" y="17" width="30" height="30" viewBox="0 0 128 128"><path fill="#fff" d="M22.67 47h99.67v73.67H22.67z"/><path data-name="original" fill="#007acc" d="M1.5 63.91v62.5h125v-125H1.5zm100.73-5a15.56 15.56 0 017.82 4.5 20.58 20.58 0 013 4c0 .16-5.4 3.81-8.69 5.85-.12.08-.6-.44-1.13-1.23a7.09 7.09 0 00-5.87-3.53c-3.79-.26-6.23 1.73-6.21 5a4.58 4.58 0 00.54 2.34c.83 1.73 2.38 2.76 7.24 4.86 8.95 3.85 12.78 6.39 15.16 10 2.66 4 3.25 10.46 1.45 15.24-2 5.2-6.9 8.73-13.83 9.9a38.32 38.32 0 01-9.52-.1 23 23 0 01-12.72-6.63c-1.15-1.27-3.39-4.58-3.25-4.82a9.34 9.34 0 011.15-.73L82 101l3.59-2.08.75 1.11a16.78 16.78 0 004.74 4.54c4 2.1 9.46 1.81 12.16-.62a5.43 5.43 0 00.69-6.92c-1-1.39-3-2.56-8.59-5-6.45-2.78-9.23-4.5-11.77-7.24a16.48 16.48 0 01-3.43-6.25 25 25 0 01-.22-8c1.33-6.23 6-10.58 12.82-11.87a31.66 31.66 0 019.49.26zm-29.34 5.24v5.12H56.66v46.23H45.15V69.26H28.88v-5a49.19 49.19 0 01.12-5.17C29.08 59 39 59 51 59h21.83z"/></svg>
 <g fill="#eef2fb"><use href="#f0g93" transform="matrix(0.0065918 0 0 0.0065918 62 30)"/><use href="#f0g240" transform="matrix(0.0065918 0 0 0.0065918 70.91 30)"/><use href="#f0g207" transform="matrix(0.0065918 0 0 0.0065918 78.86 30)"/><use href="#f0g151" transform="matrix(0.0065918 0 0 0.0065918 87.28 30)"/><use href="#f0g90" transform="matrix(0.0065918 0 0 0.0065918 95.26 30)"/><use href="#f0g146" transform="matrix(0.0065918 0 0 0.0065918 104.04 30)"/><use href="#f0g210" transform="matrix(0.0065918 0 0 0.0065918 111.91 30)"/><use href="#f0g167" transform="matrix(0.0065918 0 0 0.0065918 117.27 30)"/><use href="#f0g207" transform="matrix(0.0065918 0 0 0.0065918 120.8 30)"/><use href="#f0g217" transform="matrix(0.0065918 0 0 0.0065918 129.22 30)"/></g>
 <g fill="#6f7b96"><use href="#f1g90" transform="matrix(0.0095 0 0 0.0095 62 46)"/><use href="#f1g80" transform="matrix(0.0095 0 0 0.0095 67.7 46)"/><use href="#f1g92" transform="matrix(0.0095 0 0 0.0095 73.4 46)"/><use href="#f1g78" transform="matrix(0.0095 0 0 0.0095 79.1 46)"/><use href="#f1g109" transform="matrix(0.0095 0 0 0.0095 84.8 46)"/><use href="#f1g59" transform="matrix(0.0095 0 0 0.0095 90.5 46)"/><use href="#f1g78" transform="matrix(0.0095 0 0 0.0095 96.2 46)"/><use href="#f1g72" transform="matrix(0.0095 0 0 0.0095 101.9 46)"/><use href="#f1g91" transform="matrix(0.0095 0 0 0.0095 107.6 46)"/></g>
-<g class="nudge" style="animation-delay:-4.74s;animation-duration:12s"><path d="M145.8 18.2L152.2 11.8M147.88 11.8H152.2V16.12" fill="none" stroke="#6f7b96" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="nudge" style="animation-delay:-5.18s;animation-duration:12s"><path d="M145.8 18.2L152.2 11.8M147.88 11.8H152.2V16.12" fill="none" stroke="#6f7b96" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
 <rect x="16" y=".6" width="132" height="1" fill="url(#t-top)"/>
 <rect x=".5" y=".5" width="163" height="63" rx="15.5" fill="none" stroke="url(#t-edge)"/>
-<rect class="edge" style="animation-delay:-4.74s;animation-duration:12s" x="0.75" y="0.75" width="162.5" height="62.5" rx="15.25" fill="none" stroke="url(#t-edgeglow)" stroke-width="1.5"/>
+<rect class="edge" style="animation-delay:-5.18s;animation-duration:12s" x="0.75" y="0.75" width="162.5" height="62.5" rx="15.25" fill="none" stroke="url(#t-edgeglow)" stroke-width="1.5"/>
 </g>
 </svg>
