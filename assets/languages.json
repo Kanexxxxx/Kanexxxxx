@@ -2,7 +2,7 @@
   "languages": [
     {
       "name": "Python",
-      "bytes": 3025586,
+      "bytes": 3054532,
       "hex": "#3572A5",
       "key": "python"
     },
@@ -14,7 +14,7 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 1175508,
+      "bytes": 1178246,
       "hex": "#f1e05a",
       "key": "javascript"
     },
@@ -26,13 +26,13 @@
     },
     {
       "name": "HTML",
-      "bytes": 520892,
+      "bytes": 515823,
       "hex": "#e34c26",
       "key": "html"
     },
     {
       "name": "CSS",
-      "bytes": 415100,
+      "bytes": 416410,
       "hex": "#663399",
       "key": "css"
     },
@@ -44,7 +44,7 @@
     },
     {
       "name": "Shell",
-      "bytes": 155755,
+      "bytes": 157579,
       "hex": "#89e051",
       "key": "bash"
     },
@@ -62,7 +62,7 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 33410,
+      "bytes": 36028,
       "hex": "#012456",
       "key": "powershell"
     },
