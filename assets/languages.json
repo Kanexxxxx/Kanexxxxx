@@ -2,21 +2,27 @@
   "languages": [
     {
       "name": "Python",
-      "bytes": 3102531,
+      "bytes": 10363859,
       "hex": "#3572A5",
       "key": "python"
     },
     {
+      "name": "JavaScript",
+      "bytes": 3060910,
+      "hex": "#f1e05a",
+      "key": "javascript"
+    },
+    {
       "name": "TypeScript",
-      "bytes": 2688586,
+      "bytes": 2865485,
       "hex": "#3178c6",
       "key": "typescript"
     },
     {
-      "name": "JavaScript",
-      "bytes": 1184959,
-      "hex": "#f1e05a",
-      "key": "javascript"
+      "name": "HTML",
+      "bytes": 786397,
+      "hex": "#e34c26",
+      "key": "html"
     },
     {
       "name": "GDScript",
@@ -25,46 +31,58 @@
       "key": "gdscript"
     },
     {
-      "name": "HTML",
-      "bytes": 517639,
-      "hex": "#e34c26",
-      "key": "html"
+      "name": "Shell",
+      "bytes": 599223,
+      "hex": "#89e051",
+      "key": "bash"
     },
     {
       "name": "CSS",
-      "bytes": 416407,
+      "bytes": 475144,
       "hex": "#663399",
       "key": "css"
     },
     {
       "name": "Swift",
-      "bytes": 168483,
+      "bytes": 186679,
       "hex": "#F05138",
       "key": "lang-swift"
     },
     {
-      "name": "Shell",
-      "bytes": 160936,
-      "hex": "#89e051",
-      "key": "bash"
-    },
-    {
       "name": "PLpgSQL",
-      "bytes": 138820,
+      "bytes": 144197,
       "hex": "#336790",
       "key": "sql"
     },
     {
       "name": "Go",
-      "bytes": 73511,
+      "bytes": 75955,
       "hex": "#00ADD8",
       "key": "lang-go"
     },
     {
       "name": "PowerShell",
-      "bytes": 41886,
+      "bytes": 43167,
       "hex": "#012456",
       "key": "powershell"
+    },
+    {
+      "name": "Java",
+      "bytes": 15287,
+      "hex": "#b07219",
+      "key": "lang-java"
+    },
+    {
+      "name": "Go Template",
+      "bytes": 12036,
+      "hex": "#00ADD8",
+      "key": "lang-go-template"
+    },
+    {
+      "name": "Bicep",
+      "bytes": 9945,
+      "hex": "#519aba",
+      "key": "lang-bicep"
     },
     {
       "name": "Lua",

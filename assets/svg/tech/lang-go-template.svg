@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="64" viewBox="0 0 164 64" role="img" aria-labelledby="t d">
+<title id="t">Go Template — linguagem</title>
+<desc id="d">Go Template (linguagem). Abre o site oficial.</desc>
+<defs><clipPath id="t-clip"><rect width="164" height="64" rx="16"/></clipPath>
+<linearGradient id="t-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1a33"/><stop offset="1" stop-color="#05080f"/></linearGradient>
+<radialGradient id="t-glow" cx=".18" cy=".5" r=".75"><stop offset="0" stop-color="#00add8" stop-opacity=".22"/><stop offset="1" stop-color="#00add8" stop-opacity="0"/></radialGradient>
+<linearGradient id="t-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#00add8" stop-opacity=".45"/></linearGradient>
+<linearGradient id="t-top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><radialGradient id="t-rip"><stop offset="0" stop-color="#00add8" stop-opacity=".55"/><stop offset=".55" stop-color="#00add8" stop-opacity=".18"/><stop offset="1" stop-color="#00add8" stop-opacity="0"/></radialGradient>
+<linearGradient id="t-edgeglow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".5" stop-color="#00add8" stop-opacity=".9"/><stop offset="1" stop-color="#9aa9ff" stop-opacity=".9"/></linearGradient><path id="f0g35" d="M793 20L793 20Q587 20 432-73Q277-166 190-337Q103-508 103-743L103-743Q103-984 193-1156Q282-1327 436-1419Q590-1510 785-1510L785-1510Q908-1510 1015-1474Q1121-1438 1205-1372Q1288-1305 1342-1214Q1395-1123 1412-1014L1412-1014L1139-1014Q1121-1074 1090-1121Q1058-1168 1014-1202Q969-1236 913-1254Q856-1271 788-1271L788-1271Q668-1271 574-1210Q479-1149 425-1032Q371-915 371-745L371-745Q371-577 425-460Q479-342 574-281Q669-219 794-219L794-219Q908-219 992-263Q1075-307 1121-388Q1166-469 1166-579L1166-579L1227-569L822-569L822-779L1425-779L1425-600Q1425-409 1344-270Q1262-130 1120-55Q977 20 793 20Z"/><path id="f0g195" d="M623 23L623 23Q460 23 340-50Q220-122 155-252Q89-381 89-553L89-553Q89-727 155-858Q220-988 340-1060Q460-1132 623-1132L623-1132Q787-1132 907-1060Q1027-988 1093-858Q1158-727 1158-553L1158-553Q1158-381 1093-252Q1027-122 907-50Q787 23 623 23ZM623-188L623-188Q714-188 775-237Q835-286 865-369Q894-452 894-554L894-554Q894-657 865-740Q835-823 775-872Q714-921 623-921L623-921Q532-921 473-872Q413-823 384-741Q354-658 354-554L354-554Q354-452 384-369Q413-286 473-237Q532-188 623-188Z"/><path id="f0g93" d="M543-1265L83-1265L83-1490L1269-1490L1269-1265L810-1265L810 0L543 0L543-1265Z"/><path id="f0g151" d="M632 23L632 23Q463 23 342-48Q220-119 155-248Q89-377 89-552L89-552Q89-725 154-855Q218-985 337-1059Q455-1132 615-1132L615-1132Q717-1132 810-1099Q902-1066 974-997Q1045-928 1086-822Q1126-715 1126-568L1126-568L1126-486L212-486L212-663L997-663L875-611Q875-705 846-777Q817-848 760-888Q702-928 616-928L616-928Q530-928 470-888Q410-847 379-780Q347-712 347-629L347-629L347-507Q347-401 383-328Q419-255 484-218Q549-181 635-181L635-181Q692-181 739-198Q785-214 819-247Q853-279 870-326L870-326L1109-277Q1082-187 1017-120Q952-52 855-15Q757 23 632 23Z"/><path id="f0g187" d="M398 0L138 0L138-1118L382-1118L392-849L373-849Q397-949 448-1012Q498-1075 566-1106Q633-1136 707-1136L707-1136Q828-1136 903-1060Q977-984 1008-836L1008-836L977-836Q1000-936 1056-1003Q1111-1069 1188-1103Q1264-1136 1351-1136L1351-1136Q1452-1136 1532-1092Q1612-1048 1659-964Q1706-879 1706-754L1706-754L1706 0L1446 0L1446-714Q1446-818 1389-866Q1332-914 1252-914L1252-914Q1190-914 1144-887Q1098-860 1074-813Q1049-765 1049-702L1049-702L1049 0L795 0L795-726Q795-811 742-863Q689-914 606-914L606-914Q549-914 502-888Q454-862 426-811Q398-760 398-685L398-685L398 0Z"/><path id="f0g207" d="M398 418L138 418L138-1118L392-1118L392-933L409-933Q429-973 466-1019Q503-1065 567-1099Q630-1132 729-1132L729-1132Q859-1132 963-1066Q1067-1000 1129-872Q1190-743 1190-557L1190-557Q1190-373 1130-244Q1070-115 966-48Q861 20 728 20L728 20Q633 20 569-13Q505-45 467-91Q429-137 409-177L409-177L398-177L398 418ZM658-194L658-194Q745-194 804-242Q863-289 893-372Q923-454 923-558L923-558Q923-662 894-744Q864-825 805-872Q746-918 658-918L658-918Q572-918 513-873Q454-828 424-748Q393-667 393-558L393-558Q393-449 424-367Q454-285 514-240Q573-194 658-194Z"/><path id="f0g183" d="M138-1490L398-1490L398 0L138 0L138-1490Z"/><path id="f0g130" d="M450 23L450 23Q344 23 259-16Q174-54 125-129Q76-204 76-314L76-314Q76-409 112-471Q147-533 208-570Q268-607 344-626Q420-645 502-653L502-653Q599-664 660-672Q721-680 750-698Q778-716 778-754L778-754L778-759Q778-814 756-853Q734-891 691-912Q647-932 583-932L583-932Q518-932 471-912Q423-892 393-860Q363-828 349-791L349-791L108-840Q141-939 210-1004Q279-1068 375-1100Q470-1132 582-1132L582-1132Q661-1132 742-1114Q822-1095 889-1051Q956-1007 997-933Q1038-859 1038-747L1038-747L1038 0L789 0L789-154L779-154Q754-107 711-67Q667-26 603-2Q538 23 450 23ZM517-170L517-170Q598-170 657-202Q715-234 748-287Q780-339 780-401L780-401L780-533Q767-523 737-514Q706-505 669-498Q631-491 595-486Q558-481 533-478L533-478Q475-470 428-452Q381-434 355-402Q328-369 328-317L328-317Q328-269 353-237Q377-204 420-187Q462-170 517-170Z"/><path id="f0g217" d="M20-1118L655-1118L655-914L20-914L20-1118ZM179-293L179-1384L439-1384L439-315Q439-254 465-226Q491-197 550-197L550-197Q568-197 598-202Q627-206 645-210L645-210L686-9Q643 4 598 10Q553 15 512 15L512 15Q351 15 265-65Q179-145 179-293L179-293Z"/><path id="f1g90" d="M550 0L375 0Q327 0 291-19Q255-38 235-73Q215-108 215-155L215-155L215-648L30-648L30-730L305-730L305-155Q305-121 324-102Q343-82 375-82L375-82L550-82L550 0Z"/><path id="f1g80" d="M555 0L85 0L85-82L280-82L280-468L110-468L110-550L370-550L370-82L555-82L555 0ZM315-649L315-649Q282-649 263-666Q244-683 244-712L244-712Q244-742 263-760Q282-777 315-777L315-777Q348-777 367-760Q386-742 386-712L386-712Q386-683 367-666Q348-649 315-649Z"/><path id="f1g92" d="M182 0L92 0L92-550L182-550L182-445L201-445L182-424Q182-489 221-525Q260-560 329-560L329-560Q412-560 461-509Q510-458 510-370L510-370L510 0L420 0L420-360Q420-419 389-451Q357-482 303-482L303-482Q247-482 215-448Q182-414 182-350L182-350L182 0Z"/><path id="f1g78" d="M335 180L161 180L161 98L336 98Q378 98 398 79Q417 60 417 20L417 20L417-50L419-150L401-150L418-165Q418-105 378-70Q338-35 271-35L271-35Q186-35 137-91Q88-146 88-240L88-240L88-356Q88-450 137-505Q186-560 271-560L271-560Q338-560 378-525Q418-490 418-430L418-430L401-445L418-445L418-550L507-550L507 20Q507 94 462 137Q416 180 335 180L335 180ZM298-113L298-113Q354-113 386-148Q418-183 418-245L418-245L418-350Q418-412 386-447Q354-482 298-482L298-482Q241-482 210-448Q178-414 178-350L178-350L178-245Q178-181 210-147Q241-113 298-113Z"/><path id="f1g109" d="M299 10L299 10Q204 10 147-47Q90-103 90-200L90-200L90-550L180-550L180-200Q180-138 212-104Q244-69 299-69L299-69Q355-69 388-104Q420-138 420-200L420-200L420-550L510-550L510-200Q510-103 452-47Q394 10 299 10Z"/><path id="f1g59" d="M252 10L252 10Q165 10 115-35Q65-79 65-155L65-155Q65-232 115-276Q165-320 250-320L250-320L420-320L420-375Q420-426 390-454Q359-481 303-481L303-481Q254-481 221-461Q188-440 183-405L183-405L93-405Q102-476 160-518Q218-560 305-560L305-560Q400-560 455-511Q510-462 510-378L510-378L510 0L422 0L422-105L407-105L422-120Q422-60 376-25Q329 10 252 10ZM274-61L274-61Q338-61 379-93Q420-125 420-175L420-175L420-253L252-253Q207-253 181-228Q155-203 155-160L155-160Q155-114 187-88Q218-61 274-61Z"/><path id="f1g72" d="M300 10L300 10Q235 10 187-16Q138-42 112-90Q85-137 85-200L85-200L85-350Q85-414 112-461Q138-508 187-534Q235-560 300-560L300-560Q365-560 414-534Q462-508 489-461Q515-414 515-350L515-350L515-253L173-253L173-200Q173-135 206-101Q239-66 300-66L300-66Q352-66 384-85Q416-103 423-140L423-140L513-140Q504-71 446-31Q387 10 300 10ZM434-321L427-313L427-350Q427-415 395-450Q362-485 300-485L300-485Q239-485 206-450Q173-415 173-350L173-350L173-321L434-321Z"/><path id="f1g91" d="M149 0L66 0L66-550L145-550L145-484L163-484L149-460Q149-506 174-533Q198-560 240-560L240-560Q286-560 311-526Q336-492 336-430L336-430L309-484L351-484L332-460Q332-506 358-533Q383-560 425-560L425-560Q477-560 506-521Q534-482 534-418L534-418L534 0L451 0L451-419Q451-453 437-472Q422-491 394-491L394-491Q367-491 352-473Q336-454 336-420L336-420L336 0L264 0L264-419Q264-454 249-473Q233-491 205-491L205-491Q177-491 163-473Q149-454 149-420L149-420L149 0Z"/></defs>
+<style>
+.rise{animation:rise .8s cubic-bezier(.16,.84,.3,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+.fade{animation:fade 1s ease-out both}
+@keyframes fade{from{opacity:0}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.7)}}
+.drift-a,.drift-b,.drift-c{transform-box:fill-box;transform-origin:center}
+.drift-a{animation:driftA 16s ease-in-out infinite alternate}
+.drift-b{animation:driftB 21s ease-in-out infinite alternate}
+.drift-c{animation:driftC 26s ease-in-out infinite alternate}
+@keyframes driftA{to{transform:translate(46px,-22px) scale(1.12)}}
+@keyframes driftB{to{transform:translate(-52px,24px) scale(.9)}}
+@keyframes driftC{to{transform:translate(28px,30px) scale(1.18)}}
+.shine{animation:shine 9s cubic-bezier(.45,0,.2,1) infinite}
+@keyframes shine{0%{transform:translateX(-140%)}18%,100%{transform:translateX(260%)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{0%{opacity:.7;transform:scale(1)}80%,100%{opacity:0;transform:scale(2.8)}}
+.blink{animation:blink 1.05s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.float-a{animation:floatA 7s ease-in-out infinite alternate}
+.float-b{animation:floatB 9s ease-in-out infinite alternate}
+.float-c{animation:floatC 8s ease-in-out infinite alternate}
+@keyframes floatA{to{transform:translateY(-9px)}}
+@keyframes floatB{to{transform:translateY(8px)}}
+@keyframes floatC{to{transform:translateY(-6px)}}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.4s cubic-bezier(.16,.84,.3,1) both}
+@keyframes grow{from{transform:scaleX(0)}}
+.rise-y{transform-box:fill-box;transform-origin:center bottom;animation:riseY 1.2s cubic-bezier(.16,.84,.3,1) both}
+@keyframes riseY{from{transform:scaleY(0)}}
+.draw{stroke-dasharray:1;animation:draw 2.4s cubic-bezier(.4,0,.2,1) both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.breathe{transform-box:fill-box;transform-origin:center bottom;animation:breathe 3.6s ease-in-out infinite alternate}
+@keyframes breathe{to{transform:scaleY(.55)}}
+.flow{animation:flow 6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-48}}
+.press,.ripple,.ring{transform-box:fill-box;transform-origin:center}
+.press-soft,.press-vb{transform-box:view-box;transform-origin:50% 50%}
+.press-vb{animation:press 8s cubic-bezier(.3,.7,.3,1) infinite}
+.press{animation:press 8s cubic-bezier(.3,.7,.3,1) infinite}
+@keyframes press{0%,70%{transform:scale(1)}72.5%{transform:scale(.955)}78%{transform:scale(1.015)}83%,100%{transform:scale(1)}}
+.press-soft{animation:pressSoft 8s cubic-bezier(.3,.7,.3,1) infinite}
+@keyframes pressSoft{0%,70%{transform:scale(1)}72.5%{transform:scale(.988)}78%{transform:scale(1.003)}83%,100%{transform:scale(1)}}
+.ripple{opacity:0;animation:ripple 8s cubic-bezier(.2,.7,.3,1) infinite}
+@keyframes ripple{0%,70%{opacity:0;transform:scale(.12)}71.5%{opacity:.8}92%,100%{opacity:0;transform:scale(1)}}
+.ring{opacity:0;animation:ring 8s cubic-bezier(.2,.7,.3,1) infinite}
+@keyframes ring{0%,71%{opacity:0;transform:scale(.8)}73%{opacity:.95}93%,100%{opacity:0;transform:scale(2)}}
+.edge{opacity:0;animation:edge 8s ease-out infinite}
+@keyframes edge{0%,70%{opacity:0}73%{opacity:1}96%,100%{opacity:0}}
+.nudge{animation:nudge 8s cubic-bezier(.3,.7,.3,1) infinite}
+@keyframes nudge{0%,70%{transform:translate(0,0)}74%{transform:translate(2.5px,-2.5px)}80%{transform:translate(-.8px,.8px)}86%,100%{transform:translate(0,0)}}
+.nudge-down{animation:nudgeDown 8s cubic-bezier(.3,.7,.3,1) infinite}
+@keyframes nudgeDown{0%,70%{transform:translate(0,0)}74%{transform:translate(0,3px)}80%{transform:translate(0,-1px)}86%,100%{transform:translate(0,0)}}
+@media (prefers-reduced-motion:reduce){
+.drift-a,.drift-b,.drift-c,.float-a,.float-b,.float-c,.breathe,.wave1,.wave2,.wave3,.press,.press-soft,.press-vb,.nudge,.nudge-down{animation:none!important}
+.rise,.pop{animation-name:fade!important}
+}
+</style>
+<g class="fade" style="animation-delay:0.63s">
+<rect width="164" height="64" rx="16" fill="url(#t-bg)"/>
+<rect width="164" height="64" rx="16" fill="url(#t-glow)"/>
+<rect width="164" height="64" rx="16" fill="#fff" fill-opacity=".03"/>
+<g clip-path="url(#t-clip)"><circle class="ripple" style="animation-delay:-2.76s;animation-duration:12s" cx="32" cy="32" r="190" fill="url(#t-rip)"/></g>
+<rect x="12" y="12" width="40" height="40" rx="12" fill="#00add8" fill-opacity=".12" stroke="#00add8" stroke-opacity=".35"/>
+<svg x="17" y="17" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#00ADD8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+<g fill="#eef2fb"><use href="#f0g35" transform="matrix(0.0065918 0 0 0.0065918 62 30)"/><use href="#f0g195" transform="matrix(0.0065918 0 0 0.0065918 72.11 30)"/><use href="#f0g93" transform="matrix(0.0065918 0 0 0.0065918 83.73 30)"/><use href="#f0g151" transform="matrix(0.0065918 0 0 0.0065918 92.65 30)"/><use href="#f0g187" transform="matrix(0.0065918 0 0 0.0065918 100.63 30)"/><use href="#f0g207" transform="matrix(0.0065918 0 0 0.0065918 112.78 30)"/><use href="#f0g183" transform="matrix(0.0065918 0 0 0.0065918 121.21 30)"/><use href="#f0g130" transform="matrix(0.0065918 0 0 0.0065918 124.74 30)"/><use href="#f0g217" transform="matrix(0.0065918 0 0 0.0065918 132.49 30)"/><use href="#f0g151" transform="matrix(0.0065918 0 0 0.0065918 137.26 30)"/></g>
+<g fill="#6f7b96"><use href="#f1g90" transform="matrix(0.0095 0 0 0.0095 62 46)"/><use href="#f1g80" transform="matrix(0.0095 0 0 0.0095 67.7 46)"/><use href="#f1g92" transform="matrix(0.0095 0 0 0.0095 73.4 46)"/><use href="#f1g78" transform="matrix(0.0095 0 0 0.0095 79.1 46)"/><use href="#f1g109" transform="matrix(0.0095 0 0 0.0095 84.8 46)"/><use href="#f1g59" transform="matrix(0.0095 0 0 0.0095 90.5 46)"/><use href="#f1g78" transform="matrix(0.0095 0 0 0.0095 96.2 46)"/><use href="#f1g72" transform="matrix(0.0095 0 0 0.0095 101.9 46)"/><use href="#f1g91" transform="matrix(0.0095 0 0 0.0095 107.6 46)"/></g>
+<g class="nudge" style="animation-delay:-2.76s;animation-duration:12s"><path d="M145.8 18.2L152.2 11.8M147.88 11.8H152.2V16.12" fill="none" stroke="#6f7b96" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="16" y=".6" width="132" height="1" fill="url(#t-top)"/>
+<rect x=".5" y=".5" width="163" height="63" rx="15.5" fill="none" stroke="url(#t-edge)"/>
+<rect class="edge" style="animation-delay:-2.76s;animation-duration:12s" x="0.75" y="0.75" width="162.5" height="62.5" rx="15.25" fill="none" stroke="url(#t-edgeglow)" stroke-width="1.5"/>
+</g>
+</svg>
