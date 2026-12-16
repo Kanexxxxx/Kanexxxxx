@@ -2,13 +2,13 @@
   "languages": [
     {
       "name": "Python",
-      "bytes": 10363859,
+      "bytes": 10386903,
       "hex": "#3572A5",
       "key": "python"
     },
     {
       "name": "JavaScript",
-      "bytes": 3060910,
+      "bytes": 3067732,
       "hex": "#f1e05a",
       "key": "javascript"
     },
@@ -20,7 +20,7 @@
     },
     {
       "name": "HTML",
-      "bytes": 786397,
+      "bytes": 786582,
       "hex": "#e34c26",
       "key": "html"
     },
@@ -38,7 +38,7 @@
     },
     {
       "name": "CSS",
-      "bytes": 475144,
+      "bytes": 475885,
       "hex": "#663399",
       "key": "css"
     },
@@ -56,7 +56,7 @@
     },
     {
       "name": "Go",
-      "bytes": 75955,
+      "bytes": 79636,
       "hex": "#00ADD8",
       "key": "lang-go"
     },
